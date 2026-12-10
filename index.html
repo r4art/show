@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OANDA US Onboarding — HUB Screens 12–14 Prototype</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="proto-bar" role="region" aria-label="Prototype controls">
+  <span class="proto-label">Prototype</span>
+
+  <div class="seg-group" role="group" aria-label="Device frame">
+    <button type="button" class="seg-btn" id="btn-dev-desktop" data-act="set-dev" data-val="desktop" aria-pressed="true">Desktop</button>
+    <button type="button" class="seg-btn" id="btn-dev-mobile" data-act="set-dev" data-val="mobile" aria-pressed="false">Mobile</button>
+  </div>
+
+  <label class="proto-check">
+    <input type="checkbox" id="chk-fail">
+    <span>Simulate failed scans</span>
+  </label>
+
+  <label class="proto-check">
+    <input type="checkbox" id="chk-cam">
+    <span>Use real camera</span>
+  </label>
+
+  <div class="proto-crumb" id="proto-crumb" aria-live="polite">12 · Action required · Desktop</div>
+
+  <button type="button" class="proto-restart" data-act="restart">↺ Restart</button>
+</header>
+
+<main class="stage" id="stage"></main>
+
+<input type="file" id="hidden-file-input" class="sr-only" accept=".jpg,.jpeg,.png,.pdf,image/jpeg,image/png,application/pdf">
+
+<script src="script.js"></script>
+</body>
+</html>
